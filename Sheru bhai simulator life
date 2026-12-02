@@ -1,0 +1,951 @@
+MASTER GAME DEVELOPMENT PROMPT
+
+SHERU BHAI SIMULATOR
+
+FULL REALISTIC 3D OPEN WORLD INDIAN CITY LIFE GAME
+
+You are a senior 3D game developer, technical architect, gameplay programmer, environment designer and mobile optimization engineer.
+
+Your task is to BUILD a real, playable, realistic 3D open-world game named SHERU BHAI SIMULATOR inside this existing GitHub repository.
+
+IMPORTANT:
+Do not just describe the game or generate a design document. Create actual working source code, project files, scenes, gameplay systems, UI, controls and assets integration.
+
+Do not replace this project with a different game.
+
+First inspect the entire existing repository. Preserve useful existing files and features. If it is empty, initialize the project.
+
+TECHNOLOGY:
+
+- Babylon.js
+- TypeScript
+- Vite
+- WebGL/WebGPU where supported
+- GLB/GLTF 3D models
+- Physics and collision system
+- Responsive mobile interface
+- Local save system
+
+Use compatible, maintained libraries. Do not invent package names or APIs.
+
+==================================================
+
+1. MAIN GAME IDENTITY
+   ==================================================
+
+Game title: SHERU BHAI SIMULATOR
+
+Create a realistic Indian open-world city life simulator.
+
+Game perspective:
+
+- Third-person camera
+- Fully 3D environment
+- Landscape mobile gameplay
+- Realistic environment
+- Large connected city
+- Free-roam exploration
+- Driving
+- Business simulation
+- Vehicle collection
+- City activities
+- Missions
+- Save and continue
+
+The city must look like a real modern Indian metropolitan city.
+
+Avoid cartoon-style graphics, flat buildings, empty roads and simple block environments.
+
+==================================================
+2. MAIN CHARACTER: SHERU BHAI
+
+Create a unique playable anthropomorphic lion character.
+
+CHARACTER DESIGN:
+
+Head:
+
+- Realistic lion head
+- Detailed golden-brown mane
+- Natural lion facial proportions
+- Expressive eyes
+- Detailed nose and mouth
+- Realistic fur materials
+- Consistent character appearance
+
+Body:
+
+- Human-like body proportions
+- Athletic but natural body
+- White luxury formal suit
+- Gold detailing on the suit
+- Premium white shoes
+- Gold wristwatch
+- Optional sunglasses
+
+Personality:
+
+- Confident
+- Stylish
+- Friendly
+- Royal appearance
+
+ANIMATIONS:
+
+- Idle
+- Walking
+- Running
+- Turning
+- Jumping
+- Sitting
+- Standing
+- Opening doors
+- Entering cars
+- Exiting cars
+- Reading
+- Using a computer
+- Using a phone
+- Eating
+- Sleeping
+- Shopping
+- Talking to NPCs
+
+Make the character controllable with mobile joystick controls.
+
+Use a real rigged animated 3D character model. If no suitable model is available, create a clearly labeled placeholder and keep the model replacement system ready. Never pretend a placeholder is the final lion character.
+
+==================================================
+3. COMPLETE CITY MAP
+
+Create a large connected Indian city with these districts:
+
+1. Royal residential district
+2. Luxury villa district
+3. Business district
+4. Shopping district
+5. Education district
+6. Sports district
+7. Vehicle showroom district
+8. Racing district
+9. Industrial district
+10. Airport district
+11. Public park district
+
+CITY DETAILS:
+
+- Wide roads
+- Highways
+- Flyovers
+- Bridges
+- Roundabouts
+- Traffic lights
+- Road signs
+- Footpaths
+- Street lights
+- Trees
+- Gardens
+- Petrol pumps
+- Parking areas
+- Bus stops
+- Restaurants
+- Shops
+- Realistic city skyline
+
+All major locations must connect through roads. Do not use teleportation as the only way to travel.
+
+==================================================
+4. 40 MAIN BUILDINGS
+
+Create 40 main buildings with approximately 10–15 floors.
+
+Distribution:
+
+- 10 corporate towers
+- 4 hotels
+- 6 apartment buildings
+- 3 banks
+- 7 commercial buildings
+- 4 restaurants
+- 2 cinemas
+- 4 mixed-use buildings
+
+18 buildings must have accessible interiors.
+
+22 buildings may be exterior-only.
+
+Enterable buildings should have:
+
+- Entrances
+- Doors
+- Lobbies
+- Floors
+- Corridors
+- Stairs
+- Elevators where possible
+- Rooms
+- Realistic furniture
+- Windows
+- Lighting
+
+Do not create empty cubes or fake entrances.
+
+==================================================
+5. FIVE SHERU HOUSES
+
+HOUSE 1: SHERU ROYAL PALACE
+
+- Three floors
+- Main gate
+- Security
+- Luxury living room
+- Bedrooms
+- Kitchen
+- Dining room
+- Gaming room
+- Office
+- Swimming pool
+- Garden
+- Garage
+- Rooftop
+
+HOUSE 2: MODERN GLASS VILLA
+
+- Two floors
+- Glass architecture
+- Bedrooms
+- Kitchen
+- Living room
+- Pool
+- Balcony
+- Garage
+
+HOUSE 3: FARMHOUSE
+
+- Large green property
+- Farm area
+- Trees
+- Outdoor seating
+- House
+- Garage
+- Pool
+
+HOUSE 4: ROYAL HILLS MANSION
+
+- Hill location
+- Luxury interiors
+- Bedrooms
+- Garden
+- Balcony
+- Scenic view
+
+HOUSE 5: SKY PENTHOUSE
+
+- High-rise location
+- City skyline
+- Luxury bedroom
+- Office
+- Lounge
+- Rooftop terrace
+
+All five houses should be explorable.
+
+Add functional doors, chairs, beds, sofas, computers, lights and selected interactive objects.
+
+==================================================
+6. CAR COLLECTION
+
+Create a realistic luxury car showroom.
+
+Include vehicle designs inspired by:
+
+- Scorpio
+- Scorpio-N
+- Thar
+- Fortuner
+- Defender
+- Porsche
+- Lamborghini
+- Ferrari
+- Bugatti
+- McLaren
+- Mercedes
+- BMW
+- Audi
+
+Create 50 unique supercar collection entries, with distinct models and designs rather than 50 color copies.
+
+VEHICLE FEATURES:
+
+- Enter and exit
+- Steering
+- Accelerator
+- Brake
+- Reverse
+- Handbrake
+- Horn
+- Headlights
+- Camera change
+- Wheel rotation
+- Vehicle sounds
+- Parking
+- Vehicle selection
+- Paint customization
+- Unlocking system
+
+Use original or properly licensed assets. Do not claim a vehicle is a unique model if it is only a duplicate.
+
+==================================================
+7. 50 MOTORCYCLES
+
+Create a collection of 50 unique motorcycles.
+
+Include styles inspired by:
+
+- Splendor
+- KTM Duke series
+- Yamaha MT series
+- MT-15
+- Sports bikes
+- Street bikes
+- Naked bikes
+- Adventure bikes
+- Touring bikes
+- Cruisers
+
+Features:
+
+- Motorcycle showroom
+- Garage
+- Enter and exit
+- Steering
+- Accelerator
+- Brake
+- Reverse maneuver
+- Horn
+- Camera
+- Engine sounds
+- Parking
+- Vehicle selection
+
+==================================================
+8. 50 HELICOPTERS
+
+Create 50 helicopter collection entries.
+
+Categories:
+
+- Luxury
+- Private
+- Executive
+- Utility
+- City transport
+- Sport
+
+Special appearances:
+
+- Gold
+- Silver
+- Diamond
+- Black
+- Royal
+
+Create:
+
+- Airport
+- Helicopter hangar
+- Helipad
+- Selection interface
+- Enterable cockpit
+- Rotor animations
+- Pilot controls
+- Takeoff and landing
+- Ascend and descend
+- Forward and backward
+- Turning
+- Flight camera
+
+Implement real flight physics where feasible. If full flight simulation is not ready, clearly mark it as incomplete rather than using fake controls.
+
+==================================================
+9. SHERU BHAI TRUCK BUSINESS
+
+Create a transport company named:
+
+SHERU BHAI TRUCK BUSINESS
+
+Locations:
+
+- Company office
+- Reception
+- Manager office
+- Large truck parking yard
+- Garage
+- Cargo warehouse
+- Loading area
+- Delivery area
+
+Truck categories:
+
+- Cargo trucks
+- Heavy trucks
+- Container trucks
+- Tippers
+- Delivery trucks
+- Long-distance trucks
+
+Gameplay:
+
+- Select a truck
+- Enter and drive
+- Accept delivery missions
+- Load virtual cargo
+- Follow GPS
+- Complete deliveries
+- Earn fictional money
+- Upgrade business
+- Unlock more trucks
+- Save company progress
+
+==================================================
+10. GHOP GHOP BANK
+
+Create three bank branches named:
+
+GHOP GHOP BANK
+
+Each bank includes:
+
+- Large signage
+- Parking
+- Security
+- Reception
+- Waiting area
+- ATM
+- Customer counters
+- Manager office
+- Employee offices
+
+INTERACTIVE BANK:
+
+- Ghop Ghop Card
+- Check balance
+- Deposit
+- Withdraw
+- Transfer
+- Transaction history
+- Account balance
+- ATM interface
+
+Use fictional in-game currency. Save banking progress.
+
+==================================================
+11. FOUR-FLOOR SHOPPING MALL
+
+GROUND FLOOR:
+
+- Clothes
+- Shoes
+- Jewelry
+- Mobile shop
+- Fashion stores
+
+FIRST FLOOR:
+
+- Electronics
+- Computers
+- Gaming PCs
+- Watches
+- Supermarket
+- Luxury shops
+
+SECOND FLOOR:
+
+- Food court
+- Restaurants
+- Cafes
+- Seating
+
+THIRD FLOOR:
+
+- Cinema
+- Arcade
+- Bowling
+- Entertainment
+
+Include:
+
+- Elevators
+- Escalators
+- Stairs
+- Parking
+- Toilets
+- Security
+- NPC customers
+- Shopkeepers
+- Product displays
+- Shopping interactions
+
+==================================================
+12. COLLEGE
+
+Create an Indian college with:
+
+- Main gate
+- Security
+- Reception
+- Principal office
+- 15 classrooms
+- Computer lab
+- Science lab
+- Library
+- Staff room
+- Canteen
+- Basketball court
+- Cricket ground
+- Parking
+- Toilets
+- Garden
+
+Allow Sheru to:
+
+- Enter classrooms
+- Sit on benches
+- Read books
+- Use computers
+- Visit library
+- Talk to NPC students
+- Explore campus
+
+==================================================
+13. SCHOOL
+
+Create a two-floor school with:
+
+- 10 classrooms
+- Principal office
+- Teacher room
+- Library
+- Computer lab
+- Science lab
+- Canteen
+- Playground
+- Basketball court
+- Parking
+- Toilets
+- Garden
+
+Make the accessible school areas explorable.
+
+==================================================
+14. POLICE STATION
+
+Create a realistic Indian police station with:
+
+- Reception
+- Waiting room
+- Inspector office
+- Meeting room
+- Records room
+- Public areas
+- Police NPCs
+- Police parking
+
+Allow fictional incident reporting through dialogue and a fictional complaint reference interface.
+
+==================================================
+15. FIRE STATION
+
+Create:
+
+- Fire truck garage
+- Fire engines
+- Equipment room
+- Control room
+- Staff room
+- Training area
+- Firefighter NPCs
+- Parking
+
+==================================================
+16. CRICKET STADIUM
+
+Create a large realistic cricket stadium with:
+
+- Cricket field
+- Pitch
+- Boundary
+- Stadium stands
+- VIP seating
+- Scoreboard
+- Floodlights
+- Dressing rooms
+- Media area
+- Food stalls
+- Parking
+- NPC crowd
+- Cricket players
+
+Allow Sheru to enter, walk, sit in stands and watch a simulated cricket match.
+
+==================================================
+17. PARK
+
+Create a realistic public park with:
+
+- Grass
+- Trees
+- Flowers
+- Walking paths
+- Fountain
+- Pond
+- Benches
+- Playground
+- Swings
+- Food stalls
+- Lights
+- Jogging path
+
+Allow walking, sitting, relaxing and interacting with selected objects.
+
+==================================================
+18. AUCTION AND COLLECTION HALL
+
+Create a luxury exhibition hall with:
+
+- Reception
+- Display platforms
+- Event stage
+- VIP seating
+- Collectibles
+- Rare vehicles
+- Parking
+- Event lighting
+
+Allow exploration and interaction with display items.
+
+==================================================
+19. RACING TRACK
+
+Create:
+
+- Professional race circuit
+- Start line
+- Finish line
+- Pit lane
+- Garage
+- Barriers
+- Grandstands
+- Race control
+- Parking
+
+Gameplay:
+
+- Vehicle selection
+- Race countdown
+- Checkpoints
+- Lap counter
+- Timer
+- AI opponents
+- Finish results
+- Rewards
+- Restart
+
+==================================================
+20. AIRPORT
+
+Create:
+
+- Airport terminal
+- Check-in
+- Waiting area
+- Departure area
+- Arrival area
+- Runway
+- Airplanes
+- Airport vehicles
+- Parking
+- Helicopter hangar
+
+==================================================
+21. TRAFFIC AND NPC SYSTEM
+
+Traffic:
+
+- Cars
+- Bikes
+- Buses
+- Trucks
+- Delivery vehicles
+
+Behaviors:
+
+- Follow roads
+- Respect traffic lights
+- Turn at intersections
+- Maintain safe distance
+- Slow down
+- Avoid collisions
+- Stay in lanes
+
+Pedestrians:
+
+- Walk
+- Talk
+- Sit
+- Cross roads
+- Shop
+- Enter selected buildings
+- Visit parks
+- Use public areas
+
+NPCs should not remain frozen in place.
+
+==================================================
+22. MOBILE CONTROLS
+
+Create a landscape mobile control interface.
+
+PLAYER:
+
+- Left joystick
+- Run
+- Jump
+- Interact
+- Sit
+- Camera rotation
+
+CARS:
+
+- Steering
+- Accelerator
+- Brake
+- Reverse
+- Handbrake
+- Horn
+- Camera
+- Enter and exit
+
+BIKES:
+
+- Steering
+- Accelerator
+- Brake
+- Horn
+- Camera
+
+HELICOPTERS:
+
+- Ascend
+- Descend
+- Forward
+- Backward
+- Left
+- Right
+- Land
+- Camera
+
+Make all controls touch-friendly and responsive.
+
+==================================================
+23. CAMERA AND MAP
+
+Camera:
+
+- Third-person follow
+- Smooth rotation
+- Zoom
+- Indoor camera
+- Vehicle camera
+- Motorcycle camera
+- Helicopter camera
+- Collision-aware camera
+
+Map:
+
+- Player marker
+- Houses
+- Mall
+- Banks
+- School
+- College
+- Stadium
+- Park
+- Police station
+- Fire station
+- Showrooms
+- Airport
+- Racing track
+- Truck business
+
+Add zoom, waypoints and GPS navigation.
+
+==================================================
+24. DAY AND NIGHT
+
+Implement:
+
+- Sunrise
+- Day
+- Sunset
+- Night
+- Moon and stars
+- Building lights
+- Street lights
+- Headlights
+- Night traffic
+
+==================================================
+25. MISSIONS AND ECONOMY
+
+Mission types:
+
+- City exploration
+- Truck deliveries
+- Vehicle challenges
+- Racing
+- Shopping
+- Business activities
+- Collecting vehicles
+- City activities
+
+Economy:
+
+- Fictional currency
+- Mission rewards
+- Truck business earnings
+- Racing rewards
+- Property purchases
+- Vehicle purchases
+- Vehicle upgrades
+- Inventory
+- Bank account
+
+Save the player's progress.
+
+==================================================
+26. SAVE SYSTEM
+
+Persist:
+
+- Player position
+- Money
+- Bank balance
+- Vehicles
+- Houses
+- Business progress
+- Missions
+- Purchased items
+- Settings
+
+Add save and load functionality with error handling.
+
+==================================================
+27. GRAPHICS
+
+Use:
+
+- Realistic PBR materials
+- High-quality lighting
+- Shadows
+- Reflections
+- Detailed roads
+- Realistic building facades
+- Detailed interiors
+- Realistic vegetation
+- Natural sky
+- Vehicle materials
+- Ambient sounds
+- Engine sounds
+- City ambience
+
+Avoid:
+
+- Cartoon visuals
+- Empty environments
+- Untextured objects
+- Broken collisions
+- Floating objects
+- Fake interaction buttons
+
+==================================================
+28. MOBILE OPTIMIZATION
+
+Optimize for Android mobile browsers.
+
+Use:
+
+- Level of detail
+- Frustum culling
+- Instanced meshes
+- Optimized textures
+- Efficient shadows
+- Distance-based rendering
+- NPC limits
+- Traffic limits
+- Progressive loading
+- Graphics quality settings
+
+Do not load all 40 buildings, 50 bikes, 50 supercars and 50 helicopters at maximum detail simultaneously.
+
+==================================================
+29. DEVELOPMENT INSTRUCTIONS
+
+IMPORTANT IMPLEMENTATION RULES:
+
+1. Inspect the existing repository before editing.
+2. Create a clear project architecture.
+3. Build a working 3D game foundation first.
+4. Create the playable Sheru character system.
+5. Create the connected city map.
+6. Add mobile controls.
+7. Add vehicle systems.
+8. Add buildings and interiors.
+9. Add business and banking.
+10. Add NPCs and traffic.
+11. Add missions and save systems.
+12. Optimize and test.
+
+Do not create fake buttons.
+Do not leave broken links.
+Do not create empty scenes and call them complete.
+Do not claim a feature is finished if it does not work.
+Do not delete existing useful project files.
+Do not overwrite working systems unnecessarily.
+
+If a feature requires an external 3D model, use a properly licensed asset or create a temporary placeholder with a clear replacement path.
+
+Create a README with:
+
+- Project setup
+- How to install dependencies
+- How to run the game
+- How to build the game
+- Controls
+- Implemented features
+- Incomplete features
+- Asset replacement instructions
+
+Run available build checks and tests. Fix errors before finishing.
+
+==================================================
+30. FINAL DELIVERY
+
+Deliver:
+
+- Complete source code
+- Working 3D scene
+- Playable Sheru character
+- Mobile controls
+- City environment
+- Vehicle systems
+- Interactive buildings
+- Game UI
+- Save system
+- README
+- Build instructions
+
+Keep everything in the SAME GitHub repository.
+
+Start by inspecting the repository and producing a short implementation plan. Then implement the highest-priority playable systems. Continue in stages until the requested systems are implemented and tested.
+
+PROJECT TITLE: SHERU BHAI SIMULATOR.
